@@ -4,9 +4,9 @@
 This project is an end-to-end Data Science pipeline developed for the Data Science Mini Project at the University of Engineering & Technology (UET), Peshawar. It utilizes machine learning to predict the presence of cardiovascular disease in patients based on non-invasive clinical indicators.
 
 ## 👥 Team Members
-* **Muhammad Salman** - [Registration Number]
-* **[Teammate 2 Name]** - [Registration Number]
-* **[Teammate 3 Name]** - [Registration Number]
+* **Muhammad Salman** - 24PWBCS1284
+* **Muhammad Bilal** - 24PWBCS1278
+* **Muhammad Tahir** - 24PWBCS1336
 
 ## 📊 Dataset 
 * **Source:** [Kaggle Cardiovascular Disease Dataset](https://www.kaggle.com/datasets/sulianova/cardiovascular-disease-dataset)
